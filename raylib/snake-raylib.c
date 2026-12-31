@@ -387,6 +387,7 @@ int	etat,touche,delai;
 double	prochain;		/* heure du prochain pas */
 
 triche = (argc > 1 && !strcmp(argv[1],PASSE_MURAILLE));
+SetConfigFlags(FLAG_WINDOW_HIGHDPI);	/* toute la fenetre sur un ecran Retina */
 InitWindow(LARGEUR,HAUTEUR,"Snake");
 InitAudioDevice();
 SetTargetFPS(60);
