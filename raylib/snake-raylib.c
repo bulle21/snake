@@ -356,7 +356,7 @@ DrawRectangleLines(MARGE - 1,HAUT - 1,NBCOL * CASE + 2,NBLIG * CASE + 2,
 	triche ? LIGHTGRAY : DARKGRAY);
 
 if(etat != JEU)	{
-	DrawRectangle(MARGE,HAUT + 150,NBCOL * CASE,180,Fade(RAYWHITE,0.9));
+	DrawRectangle(MARGE,HAUT,NBCOL * CASE,NBLIG * CASE,Fade(RAYWHITE,0.8));
 	if(etat == ATTENTE)	{
 		centrer("SNAKE",HAUT + 170,60,DARKGREEN);
 		centrer(VERSION,HAUT + 235,20,GRAY);
