@@ -29,4 +29,4 @@ make
 
 ou `./snake-raylib triche` pour traverser les murs.
 
-![Le snake avec raylib](raylib/capture.png)
+![Le snake avec raylib](raylib/demo.gif)
